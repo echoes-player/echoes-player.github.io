@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PrivacyView from '../components/PrivacyView';
+
+const baseUrl = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Privacy Policy — Echoes Music Player"
+  description="Official Privacy Policy for Echoes (com.echoes.music) — 100% offline, zero ads, zero trackers, no INTERNET permission."
+>
+  <PrivacyView client:load baseUrl={baseUrl} />
+</BaseLayout>

@@ -1,0 +1,13 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import EchoesHome from '../components/EchoesHome';
+
+const baseUrl = import.meta.env.BASE_URL;
+---
+
+<BaseLayout
+  title="Echoes — Minimalist Offline Local Music Player for Android"
+  description="A minimalist, atmospheric, 100% offline and open-source (GPLv3) Android local music player built with Kotlin, Jetpack Compose, and AndroidX Media3."
+>
+  <EchoesHome client:load baseUrl={baseUrl} />
+</BaseLayout>
