@@ -1,10 +1,11 @@
 # Echoes — Official Website
 
-Official website for **Echoes**, a native Android offline local music player built with Kotlin, Jetpack Compose (Material 3), and AndroidX Media3.
+Official website for **Echoes**, a minimalist, atmospheric open-source local music & physical Audio CD (`CD-DA`) player for **Android** and **Windows Desktop**.
 
 - **Live Website:** https://echoes-player.github.io/
 - **Privacy Policy:** https://echoes-player.github.io/privacy
-- **Android Source Code & Releases:** https://github.com/axlandrade/echoes
+- **Android Repository (`v0.1.3`):** https://github.com/axlandrade/echoes
+- **Windows Desktop Repository (`v0.1.0`):** https://github.com/axlandrade/echoes-desktop
 
 ## Stack
 
