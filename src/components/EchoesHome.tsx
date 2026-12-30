@@ -93,10 +93,10 @@ cd echoes-desktop
 .\\gradlew.bat prepareBundledVlc test packageMsi packageExe packagePortableZip`;
 
 const WINDOWS_RELEASE_BASE =
-  'https://github.com/axlandrade/echoes-desktop/releases/download/v0.1.1';
-const WINDOWS_EXE_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.1-windows-x64-setup.exe`;
-const WINDOWS_MSI_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.1-windows-x64.msi`;
-const WINDOWS_ZIP_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.1-windows-x64-portable.zip`;
+  'https://github.com/axlandrade/echoes-desktop/releases/download/v0.1.2';
+const WINDOWS_EXE_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.2-windows-x64-setup.exe`;
+const WINDOWS_MSI_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.2-windows-x64.msi`;
+const WINDOWS_ZIP_URL = `${WINDOWS_RELEASE_BASE}/Echoes-0.1.2-windows-x64-portable.zip`;
 
 const PIX_KEY = 'dev.axlandrade@proton.me';
 
