@@ -12,13 +12,13 @@ export const translations = {
       github: 'GitHub',
     },
     hero: {
-      badge: 'Android v0.1.3 & Windows v0.1.0 • 100% Open Source • GNU GPLv3',
+      badge: 'Android v0.1.3 & Windows v0.1.1 • 100% Open Source • GNU GPLv3',
       titleLine1: 'Your local music & CDs.',
       titleLine2: 'Minimalist, atmospheric, and free.',
       subtitle:
         'A native music player for Android and Windows Desktop crafted with Kotlin & Compose Material 3. Play your MP3, FLAC, WAV, OGG, M4A library and physical Audio CDs with Light & Dark themes, zero ads, and zero trackers.',
       downloadApk: 'Android APK (v0.1.3)',
-      downloadWindows: 'Windows x64 (v0.1.0)',
+      downloadWindows: 'Windows x64 (v0.1.1)',
       obtainium: 'Obtainium',
       viewAndroidSource: 'Android Repo',
       viewWindowsSource: 'Windows Repo',
@@ -29,7 +29,7 @@ export const translations = {
       amoledLabel: 'AMOLED',
     },
     windowsSection: {
-      eyebrow: 'NEW • ECHOES FOR WINDOWS DESKTOP v0.1.0',
+      eyebrow: 'NEW • ECHOES FOR WINDOWS DESKTOP v0.1.1',
       heading: 'Widescreen atmosphere. Full physical Audio CD support.',
       subheading:
         'Built with Kotlin & Compose Multiplatform for Desktop and bundled with libVLC — works out of the box on Windows 10 & 11 with zero external dependencies.',
@@ -74,7 +74,7 @@ export const translations = {
       eyebrow: 'DESIGNED WITH INTENTION',
       heading: 'Everything a local music player should be. Nothing it shouldn’t.',
       subheading:
-        'Consistent design tokens, smart library filters, and accurate album ordering across Android (v0.1.3) and Windows (v0.1.0).',
+        'Consistent design tokens, smart library filters, and accurate album ordering across Android (v0.1.3) and Windows (v0.1.1).',
       cards: [
         {
           title: 'Privacy First & Offline',
@@ -227,13 +227,13 @@ export const translations = {
       github: 'GitHub',
     },
     hero: {
-      badge: 'Android v0.1.3 & Windows v0.1.0 • 100% Código Aberto • GNU GPLv3',
+      badge: 'Android v0.1.3 & Windows v0.1.1 • 100% Código Aberto • GNU GPLv3',
       titleLine1: 'Suas músicas locais e CDs.',
       titleLine2: 'Minimalista, atmosférico e livre.',
       subtitle:
         'Player de música nativo para Android e Windows Desktop criado com Kotlin e Compose Material 3. Ouça sua coleção MP3, FLAC, WAV, OGG, M4A e CDs físicos de áudio com Modo Claro e Escuro, zero anúncios e zero rastreadores.',
       downloadApk: 'Android APK (v0.1.3)',
-      downloadWindows: 'Windows x64 (v0.1.0)',
+      downloadWindows: 'Windows x64 (v0.1.1)',
       obtainium: 'Obtainium',
       viewAndroidSource: 'Repo Android',
       viewWindowsSource: 'Repo Windows',
@@ -244,7 +244,7 @@ export const translations = {
       amoledLabel: 'AMOLED',
     },
     windowsSection: {
-      eyebrow: 'NOVO • ECHOES PARA WINDOWS DESKTOP v0.1.0',
+      eyebrow: 'NOVO • ECHOES PARA WINDOWS DESKTOP v0.1.1',
       heading: 'Atmosfera widescreen. Suporte completo a CDs físicos de áudio.',
       subheading:
         'Construído em Kotlin + Compose Multiplatform for Desktop com libVLC embutido — roda direto no Windows 10 e 11 sem precisar instalar nada externo.',
@@ -289,7 +289,7 @@ export const translations = {
       eyebrow: 'CRIADO COM PROPÓSITO',
       heading: 'Tudo o que um player local deve ser. Nada de poluição.',
       subheading:
-        'Mesma identidade visual, filtros inteligentes de biblioteca e ordenação fiel aos álbuns no Android (v0.1.3) e no Windows (v0.1.0).',
+        'Mesma identidade visual, filtros inteligentes de biblioteca e ordenação fiel aos álbuns no Android (v0.1.3) e no Windows (v0.1.1).',
       cards: [
         {
           title: 'Privacidade Real & Offline',
